@@ -1,0 +1,19 @@
+# ==============================================================================
+# Sell Karo Online - Hostinger Canonical WWW & HTTPS Redirect
+# ==============================================================================
+RewriteEngine On
+
+# Redirect non-www (sellkaroonline.com) to www (www.sellkaroonline.com)
+RewriteCond %{HTTP_HOST} ^sellkaroonline\.com [NC]
+RewriteRule ^(.*)$ https://www.sellkaroonline.com/$1 [L,R=301]
+
+# Force HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://www.sellkaroonline.com/$1 [L,R=301]
+
+# Prevent aggressive browser caching of HTML and Service Worker
+<FilesMatch "\.(html|htm|js|json)$">
+  <IfModule mod_headers.c>
+    Header set Cache-Control "no-cache, must-revalidate"
+  </IfModule>
+</FilesMatch>
