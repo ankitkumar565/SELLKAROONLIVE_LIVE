@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-label="Blog hero illustration">
+  <rect width="900" height="360" fill="#b4b9b1"/>
+
+  <g transform="translate(60,30)">
+    <g transform="translate(0,0)">
+      <rect width="110" height="110" rx="8" fill="#d4b58a"/>
+      <text x="55" y="75" text-anchor="middle" font-size="68" font-weight="800" font-family="Poppins, Arial, sans-serif" fill="#2b2f36">B</text>
+    </g>
+    <g transform="translate(150,0)">
+      <rect width="110" height="110" rx="8" fill="#d4b58a"/>
+      <text x="55" y="75" text-anchor="middle" font-size="68" font-weight="800" font-family="Poppins, Arial, sans-serif" fill="#2b2f36">L</text>
+    </g>
+    <g transform="translate(300,0)">
+      <rect width="110" height="110" rx="8" fill="#d4b58a"/>
+      <text x="55" y="75" text-anchor="middle" font-size="68" font-weight="800" font-family="Poppins, Arial, sans-serif" fill="#2b2f36">O</text>
+    </g>
+    <g transform="translate(450,0)">
+      <rect width="110" height="110" rx="8" fill="#d4b58a"/>
+      <text x="55" y="75" text-anchor="middle" font-size="68" font-weight="800" font-family="Poppins, Arial, sans-serif" fill="#2b2f36">G</text>
+    </g>
+  </g>
+
+  <g transform="translate(165,140)">
+    <rect x="0" y="0" width="540" height="190" rx="12" fill="#f3f4f2" stroke="#d8dcd8" stroke-width="2"/>
+
+    <g stroke="#d2d6d7" stroke-width="1">
+      <path d="M0 0V190"/>
+      <path d="M0 20H540"/>
+      <path d="M0 40H540"/>
+      <path d="M0 60H540"/>
+      <path d="M0 80H540"/>
+      <path d="M0 100H540"/>
+      <path d="M0 120H540"/>
+      <path d="M0 140H540"/>
+      <path d="M0 160H540"/>
+      <path d="M0 180H540"/>
+      <path d="M20 0V190"/>
+      <path d="M40 0V190"/>
+      <path d="M60 0V190"/>
+      <path d="M80 0V190"/>
+      <path d="M100 0V190"/>
+      <path d="M120 0V190"/>
+      <path d="M140 0V190"/>
+      <path d="M160 0V190"/>
+      <path d="M180 0V190"/>
+      <path d="M200 0V190"/>
+      <path d="M220 0V190"/>
+      <path d="M240 0V190"/>
+      <path d="M260 0V190"/>
+      <path d="M280 0V190"/>
+      <path d="M300 0V190"/>
+      <path d="M320 0V190"/>
+      <path d="M340 0V190"/>
+      <path d="M360 0V190"/>
+      <path d="M380 0V190"/>
+      <path d="M400 0V190"/>
+      <path d="M420 0V190"/>
+      <path d="M440 0V190"/>
+      <path d="M460 0V190"/>
+      <path d="M480 0V190"/>
+      <path d="M500 0V190"/>
+      <path d="M520 0V190"/>
+    </g>
+
+    <g fill="none" stroke="#1e1e1f" stroke-linecap="round">
+      <path d="M520 30v120" stroke-width="2"/>
+      <path d="M520 25l-20 20" stroke-width="2"/>
+      <path d="M520 25l20 20" stroke-width="2"/>
+      <path d="M500 43h40" stroke-width="2"/>
+    </g>
+
+    <g transform="translate(460,5)">
+      <rect x="0" y="0" width="90" height="30" rx="15" fill="#1d6be0"/>
+      <rect x="8" y="-8" width="80" height="18" rx="9" fill="#2d7dff"/>
+      <rect x="36" y="10" width="18" height="66" rx="5" fill="#1d6be0"/>
+      <circle cx="45" cy="86" r="10" fill="#1d6be0"/>
+      <ellipse cx="46" cy="78" rx="18" ry="8" fill="#1d6be0"/>
+    </g>
+  </g>
+</svg>

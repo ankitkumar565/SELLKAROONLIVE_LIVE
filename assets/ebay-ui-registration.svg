@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" width="1000" height="750" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <!-- Background -->
+  <rect width="1000" height="750" fill="#F8FAFC"/>
+
+  <!-- Browser Window Wrapper -->
+  <rect x="20" y="20" width="960" height="710" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="20" y="20" width="960" height="42" rx="14" fill="#F1F5F9"/>
+  <circle cx="44" cy="41" r="5" fill="#EF4444"/>
+  <circle cx="60" cy="41" r="5" fill="#F59E0B"/>
+  <circle cx="76" cy="41" r="5" fill="#10B981"/>
+  <rect x="260" y="28" width="480" height="26" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="500" y="45" font-size="11" font-weight="600" fill="#64748B" text-anchor="middle">https://www.ebay.com/help/selling/getting-paid/introducing-managed-payments</text>
+
+  <!-- eBay Header Bar -->
+  <rect x="20" y="62" width="960" height="52" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="48" y="96" font-size="22" font-weight="800">
+    <tspan fill="#E53238">e</tspan><tspan fill="#0064D2">b</tspan><tspan fill="#F5AF02">a</tspan><tspan fill="#86B817">y</tspan>
+  </text>
+  <text x="108" y="95" font-size="14" font-weight="700" fill="#475569">Seller Onboarding &amp; Managed Payments</text>
+
+  <!-- Progress Bar Stepper -->
+  <g transform="translate(60, 140)">
+    <rect x="0" y="0" width="880" height="60" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <circle cx="80" cy="30" r="16" fill="#10B981"/>
+    <text x="80" y="35" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">✓</text>
+    <text x="110" y="34" font-size="12" font-weight="700" fill="#0F172A">Business Verification</text>
+
+    <line x1="260" y1="30" x2="330" y2="30" stroke="#10B981" stroke-width="3"/>
+
+    <circle cx="360" cy="30" r="16" fill="#10B981"/>
+    <text x="360" y="35" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">✓</text>
+    <text x="390" y="34" font-size="12" font-weight="700" fill="#0F172A">Payoneer Linkage</text>
+
+    <line x1="530" y1="30" x2="600" y2="30" stroke="#10B981" stroke-width="3"/>
+
+    <circle cx="630" cy="30" r="16" fill="#0064D2"/>
+    <text x="630" y="35" font-size="12" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="660" y="34" font-size="12" font-weight="700" fill="#0064D2">Global Selling Limits</text>
+  </g>
+
+  <!-- Main Card Form -->
+  <g transform="translate(60, 225)">
+    <!-- Verification Status Banner -->
+    <rect x="0" y="0" width="880" height="85" rx="12" fill="#F0FDF4" stroke="#86EFAC" stroke-width="1.5"/>
+    <circle cx="45" cy="42" r="22" fill="#10B981"/>
+    <text x="45" y="49" font-size="20" font-weight="800" fill="#FFFFFF" text-anchor="middle">✓</text>
+    <text x="85" y="36" font-size="16" font-weight="800" fill="#166534">Your Global eBay Business Account is 100% Active</text>
+    <text x="85" y="58" font-size="12" font-weight="500" fill="#15803D">Payoneer account linked successfully. Daily USD, GBP &amp; EUR payouts enabled directly to your Indian bank account.</text>
+
+    <!-- Details Grid -->
+    <rect x="0" y="105" width="425" height="360" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="25" y="140" font-size="15" font-weight="800" fill="#0F172A">Business &amp; Export Verification</text>
+
+    <text x="25" y="175" font-size="11" font-weight="700" fill="#64748B">LEGAL ENTITY</text>
+    <text x="25" y="195" font-size="13" font-weight="700" fill="#0F172A">Indian Private Limited / LLP</text>
+
+    <text x="25" y="230" font-size="11" font-weight="700" fill="#64748B">IEC CODE (IMPORT EXPORT CODE)</text>
+    <text x="25" y="250" font-size="13" font-weight="700" fill="#0F172A">IEC-0518092411 (Verified ✓)</text>
+
+    <text x="25" y="285" font-size="11" font-weight="700" fill="#64748B">LUT (LETTER OF UNDERTAKING)</text>
+    <text x="25" y="305" font-size="13" font-weight="700" fill="#0F172A">ARN-AD0801240092144 (Zero IGST Export ✓)</text>
+
+    <text x="25" y="340" font-size="11" font-weight="700" fill="#64748B">STORE REGISTRATION</text>
+    <text x="25" y="360" font-size="13" font-weight="700" fill="#0064D2">eBay Anchor Store (Unlimited Free Insertions)</text>
+
+    <!-- Right Side: Selling Limits & Payouts -->
+    <rect x="455" y="105" width="425" height="360" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="480" y="140" font-size="15" font-weight="800" fill="#0F172A">Global Selling Limits &amp; Payouts</text>
+
+    <!-- Monthly Limit Box -->
+    <rect x="480" y="165" width="375" height="75" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+    <text x="500" y="195" font-size="11" font-weight="700" fill="#0064D2">APPROVED MONTHLY SELLING LIMIT</text>
+    <text x="500" y="222" font-size="22" font-weight="800" fill="#0F172A">50,000 items / $500,000 USD</text>
+
+    <!-- Payoneer Box -->
+    <rect x="480" y="255" width="375" height="75" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="500" y="285" font-size="11" font-weight="700" fill="#64748B">PAYONEER MANAGED PAYMENTS</text>
+    <text x="500" y="310" font-size="14" font-weight="800" fill="#10B981">✓ Auto Daily Settlement in INR (HDFC / ICICI)</text>
+
+    <!-- Action Button -->
+    <rect x="480" y="355" width="375" height="50" rx="25" fill="#0064D2"/>
+    <text x="667" y="386" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">Proceed to Create Listings →</text>
+  </g>
+</svg>

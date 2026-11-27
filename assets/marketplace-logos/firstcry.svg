@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="fcGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFDD00"/>
+      <stop offset="100%" stop-color="#FFC400"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="26" fill="url(#fcGrad)"/>
+  <g transform="translate(18, 30)">
+    <!-- FirstCry iconic typography / blocks -->
+    <rect x="6" y="8" width="22" height="22" rx="6" fill="#00AEEF"/>
+    <text x="17" y="24" font-family="'Poppins', sans-serif" font-weight="900" font-size="14" fill="#FFFFFF" text-anchor="middle">1st</text>
+    
+    <rect x="32" y="8" width="22" height="22" rx="6" fill="#ED1C24"/>
+    <text x="43" y="24" font-family="'Poppins', sans-serif" font-weight="900" font-size="14" fill="#FFFFFF" text-anchor="middle">C</text>
+
+    <text x="42" y="48" font-family="'Poppins', sans-serif" font-weight="900" font-size="14" fill="#1C2430" text-anchor="middle" letter-spacing="1">firstcry</text>
+  </g>
+</svg>

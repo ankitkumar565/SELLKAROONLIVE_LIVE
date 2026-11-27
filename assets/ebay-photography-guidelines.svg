@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="photoGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#photoGrad)"/>
+
+  <!-- Header Banner -->
+  <rect x="0" y="0" width="1200" height="74" fill="#020617"/>
+  <text x="50" y="46" font-size="24" font-weight="800">
+    <tspan fill="#E53238">e</tspan><tspan fill="#0064D2">b</tspan><tspan fill="#F5AF02">a</tspan><tspan fill="#86B817">y</tspan>
+  </text>
+  <text x="114" y="46" font-size="18" font-weight="800" fill="#FFFFFF">SELLER CATALOGUING: PROFESSIONAL STUDIO GUIDELINES</text>
+  
+  <rect x="1000" y="20" width="150" height="34" rx="17" fill="#10B981"/>
+  <text x="1075" y="42" font-size="11" font-weight="800" fill="#FFFFFF" text-anchor="middle">✓ TOP RATED COMPLIANT</text>
+
+  <!-- Left Column: Studio Rules & Pillars -->
+  <g transform="translate(60, 110)">
+    <!-- Pillar 1: Pure White Background -->
+    <rect x="0" y="0" width="310" height="150" rx="14" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="24" y="34" font-size="15" font-weight="800" fill="#F5AF02">1. Pure White Background</text>
+    <text x="24" y="60" font-size="12" font-weight="500" fill="#E2E8F0" width="260">
+      • RGB 255, 255, 255 seamless backdrop
+    </text>
+    <text x="24" y="82" font-size="12" font-weight="500" fill="#E2E8F0">
+      • No distracting borders or watermarks
+    </text>
+    <text x="24" y="104" font-size="12" font-weight="500" fill="#E2E8F0">
+      • Product occupies 80-90% of frame
+    </text>
+    <text x="24" y="126" font-size="11" font-weight="700" fill="#10B981">✓ Essential for eBay Cassini Rank 1</text>
+
+    <!-- Pillar 2: 12 High-Res Images -->
+    <rect x="0" y="174" width="310" height="150" rx="14" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="24" y="208" font-size="15" font-weight="800" fill="#0064D2">2. Minimum 1600px Resolution</text>
+    <text x="24" y="234" font-size="12" font-weight="500" fill="#E2E8F0">
+      • Enables 2x eBay zoom magnifier
+    </text>
+    <text x="24" y="256" font-size="12" font-weight="500" fill="#E2E8F0">
+      • 1:1 Square or 4:3 Aspect Ratio
+    </text>
+    <text x="24" y="278" font-size="12" font-weight="500" fill="#E2E8F0">
+      • Front, back, side &amp; interior angles
+    </text>
+    <text x="24" y="300" font-size="11" font-weight="700" fill="#10B981">✓ Zero JPEG compression artifacts</text>
+
+    <!-- Pillar 3: Scale & Measurements -->
+    <rect x="0" y="348" width="310" height="150" rx="14" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+    <text x="24" y="382" font-size="15" font-weight="800" fill="#86B817">3. Details, Hallmarks &amp; Scale</text>
+    <text x="24" y="408" font-size="12" font-weight="500" fill="#E2E8F0">
+      • Macro shots of jewelry hallmarks / MPN
+    </text>
+    <text x="24" y="430" font-size="12" font-weight="500" fill="#E2E8F0">
+      • Measurement tape / ruler references
+    </text>
+    <text x="24" y="452" font-size="12" font-weight="500" fill="#E2E8F0">
+      • Natural daylight-balanced lighting (5500K)
+    </text>
+    <text x="24" y="474" font-size="11" font-weight="700" fill="#10B981">✓ Eliminates Item Not As Described disputes</text>
+  </g>
+
+  <!-- Right Visual Stage: Photo Studio Mockup -->
+  <g transform="translate(410, 110)">
+    <!-- Photo Booth Stage Box -->
+    <rect x="0" y="0" width="730" height="500" rx="16" fill="#FFFFFF"/>
+    
+    <!-- Studio Header -->
+    <rect x="0" y="0" width="730" height="42" rx="16" fill="#F8FAFC"/>
+    <text x="24" y="26" font-size="12" font-weight="700" fill="#475569">STUDIO LIGHTING SETUP &amp; MULTI-ANGLE SHOWCASE</text>
+
+    <!-- Studio Floor & Backdrop -->
+    <rect x="30" y="60" width="670" height="410" rx="12" fill="#F1F5F9"/>
+
+    <!-- Seamless White Backdrop curved -->
+    <path d="M70,90 L630,90 L630,340 C630,380 590,420 550,420 L150,420 C110,420 70,380 70,340 Z" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+
+    <!-- Studio Softbox Left -->
+    <polygon points="90,140 170,110 170,230 90,260" fill="#0F172A"/>
+    <polygon points="170,110 170,230 160,220 160,120" fill="#FFE500" opacity="0.6"/>
+    <line x1="130" y1="260" x2="130" y2="400" stroke="#475569" stroke-width="3"/>
+    <line x1="90" y1="400" x2="170" y2="400" stroke="#475569" stroke-width="3"/>
+    <text x="130" y="295" font-size="9" font-weight="800" fill="#0064D2" text-anchor="middle">5500K KEY LIGHT</text>
+
+    <!-- Studio Softbox Right -->
+    <polygon points="610,140 530,110 530,230 610,260" fill="#0F172A"/>
+    <polygon points="530,110 530,230 540,220 540,120" fill="#FFE500" opacity="0.6"/>
+    <line x1="570" y1="260" x2="570" y2="400" stroke="#475569" stroke-width="3"/>
+    <line x1="530" y1="400" x2="610" y2="400" stroke="#475569" stroke-width="3"/>
+    <text x="570" y="295" font-size="9" font-weight="800" fill="#0064D2" text-anchor="middle">FILL LIGHT</text>
+
+    <!-- Center Product Display Pedestal -->
+    <ellipse cx="350" cy="340" rx="90" ry="24" fill="#E2E8F0"/>
+    <rect x="290" y="220" width="120" height="110" rx="14" fill="#0F172A"/>
+    <text x="350" y="280" font-size="12" font-weight="800" fill="#FFE11B" text-anchor="middle">LUXURY SKU</text>
+
+    <!-- Camera on Tripod Front -->
+    <circle cx="350" cy="410" r="16" fill="#0F172A"/>
+    <circle cx="350" cy="410" r="10" fill="#0064D2"/>
+    <line x1="350" y1="426" x2="310" y2="470" stroke="#0F172A" stroke-width="3"/>
+    <line x1="350" y1="426" x2="390" y2="470" stroke="#0F172A" stroke-width="3"/>
+    <line x1="350" y1="426" x2="350" y2="470" stroke="#0F172A" stroke-width="3"/>
+
+    <!-- Green Checkmark Badges -->
+    <rect x="260" y="80" width="180" height="28" rx="6" fill="#10B981"/>
+    <text x="350" y="99" font-size="11" font-weight="800" fill="#FFFFFF" text-anchor="middle">✓ ZERO SHADOW ON BACKDROP</text>
+
+    <rect x="250" y="125" width="200" height="26" rx="6" fill="#0064D2"/>
+    <text x="350" y="142" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">12 HIGH-RES IMAGES ATTACHED</text>
+  </g>
+</svg>

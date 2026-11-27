@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="zeptoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B006A"/>
+      <stop offset="100%" stop-color="#230040"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="26" fill="url(#zeptoGrad)"/>
+  <g transform="translate(26, 26)">
+    <!-- Zepto bold italic 'Z' -->
+    <path fill="#FF3269" d="M12 12h44l-24 28h24c2.2 0 4 1.8 4 4s-1.8 4-4 4H12c-2.2 0-4-1.8-4-4 0-1.2.5-2.3 1.4-3.1L35 18H12c-2.2 0-4-1.8-4-4s1.8-2 4-2z"/>
+    <circle cx="56" cy="16" r="4.5" fill="#FFE11B"/>
+  </g>
+</svg>

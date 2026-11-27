@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" width="1000" height="750" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <!-- Background -->
+  <rect width="1000" height="750" fill="#F8FAFC"/>
+
+  <!-- Browser Window Wrapper -->
+  <rect x="20" y="20" width="960" height="710" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="20" y="20" width="960" height="42" rx="14" fill="#F1F5F9"/>
+  <circle cx="44" cy="41" r="5" fill="#EF4444"/>
+  <circle cx="60" cy="41" r="5" fill="#F59E0B"/>
+  <circle cx="76" cy="41" r="5" fill="#10B981"/>
+  <rect x="260" y="28" width="480" height="26" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="500" y="45" font-size="11" font-weight="600" fill="#64748B" text-anchor="middle">https://www.ebay.com/sl/prelist/suggest</text>
+
+  <!-- eBay Header Bar -->
+  <rect x="20" y="62" width="960" height="52" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="48" y="96" font-size="22" font-weight="800">
+    <tspan fill="#E53238">e</tspan><tspan fill="#0064D2">b</tspan><tspan fill="#F5AF02">a</tspan><tspan fill="#86B817">y</tspan>
+  </text>
+  <text x="108" y="95" font-size="14" font-weight="700" fill="#475569">Listing Tool • Advanced SYI Console</text>
+
+  <!-- Left Column: Form Details -->
+  <g transform="translate(50, 130)">
+    <!-- Title Input -->
+    <text x="0" y="16" font-size="13" font-weight="700" fill="#0F172A">Item Title (80 character max optimization)</text>
+    <rect x="0" y="26" width="560" height="42" rx="8" fill="#FFFFFF" stroke="#0064D2" stroke-width="1.5"/>
+    <text x="14" y="52" font-size="12" font-weight="600" fill="#0F172A">Handcrafted Genuine Leather Messenger Bag Laptop Briefcase Vintage Brown</text>
+    <text x="550" y="82" font-size="10" font-weight="700" fill="#10B981" text-anchor="end">78/80 Characters Used • 100% Cassini Optimized</text>
+
+    <!-- Category Breadcrumb -->
+    <text x="0" y="110" font-size="13" font-weight="700" fill="#0F172A">Category</text>
+    <rect x="0" y="120" width="560" height="38" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="14" y="144" font-size="12" font-weight="600" fill="#475569">Clothing, Shoes &amp; Accessories &gt; Men &gt; Men's Bags &gt; Briefcases</text>
+
+    <!-- Item Specifics Section (Cassini Goldmine) -->
+    <text x="0" y="186" font-size="13" font-weight="700" fill="#0F172A">Required &amp; Recommended Item Specifics (100% Complete)</text>
+    <rect x="0" y="196" width="560" height="150" rx="10" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    
+    <!-- Specifics Grid -->
+    <text x="16" y="224" font-size="11" font-weight="700" fill="#64748B">Brand:</text>
+    <text x="80" y="224" font-size="11" font-weight="700" fill="#0F172A">Unbranded / Custom</text>
+
+    <text x="290" y="224" font-size="11" font-weight="700" fill="#64748B">Material:</text>
+    <text x="360" y="224" font-size="11" font-weight="700" fill="#0F172A">100% Full Grain Leather</text>
+
+    <text x="16" y="260" font-size="11" font-weight="700" fill="#64748B">Color:</text>
+    <text x="80" y="260" font-size="11" font-weight="700" fill="#0F172A">Vintage Distressed Brown</text>
+
+    <text x="290" y="260" font-size="11" font-weight="700" fill="#64748B">Style:</text>
+    <text x="360" y="260" font-size="11" font-weight="700" fill="#0F172A">Messenger / Satchel</text>
+
+    <text x="16" y="296" font-size="11" font-weight="700" fill="#64748B">Country:</text>
+    <text x="80" y="296" font-size="11" font-weight="700" fill="#0F172A">India (Handmade)</text>
+
+    <text x="290" y="296" font-size="11" font-weight="700" fill="#64748B">Features:</text>
+    <text x="360" y="296" font-size="11" font-weight="700" fill="#0F172A">Padded Laptop Pocket, Strap</text>
+
+    <text x="16" y="332" font-size="11" font-weight="700" fill="#64748B">MPN / UPC:</text>
+    <text x="90" y="332" font-size="11" font-weight="700" fill="#0064D2">Does Not Apply (Exemption Cleared)</text>
+
+    <!-- Pricing & Shipping Rate Table -->
+    <text x="0" y="375" font-size="13" font-weight="700" fill="#0F172A">Pricing &amp; Multi-Country International Shipping</text>
+    <g transform="translate(0, 385)">
+      <rect x="0" y="0" width="270" height="70" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <text x="14" y="24" font-size="11" font-weight="700" fill="#64748B">BUY IT NOW PRICE</text>
+      <text x="14" y="52" font-size="20" font-weight="800" fill="#0064D2">$69.99 USD</text>
+
+      <rect x="290" y="0" width="270" height="70" rx="8" fill="#F8FAFC" stroke="#E2E8F0"/>
+      <text x="304" y="24" font-size="11" font-weight="700" fill="#64748B">INTERNATIONAL SHIPPING RATE</text>
+      <text x="304" y="52" font-size="16" font-weight="800" fill="#10B981">Free Standard (eIS / DHL)</text>
+    </g>
+
+    <!-- Submit Button -->
+    <rect x="0" y="475" width="260" height="46" rx="23" fill="#0064D2"/>
+    <text x="130" y="504" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">List Item with Verified Specs</text>
+  </g>
+
+  <!-- Right Column: Listing Quality Scorecard -->
+  <g transform="translate(640, 130)">
+    <rect x="0" y="0" width="310" height="520" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    
+    <!-- Quality Meter Circular -->
+    <circle cx="155" cy="100" r="60" fill="none" stroke="#F1F5F9" stroke-width="12"/>
+    <circle cx="155" cy="100" r="60" fill="none" stroke="#10B981" stroke-width="12" stroke-dasharray="377" stroke-dashoffset="38" stroke-linecap="round" transform="rotate(-90 155 100)"/>
+    <text x="155" y="96" font-size="28" font-weight="800" fill="#0F172A" text-anchor="middle">100%</text>
+    <text x="155" y="116" font-size="11" font-weight="700" fill="#10B981" text-anchor="middle">EXCELLENT</text>
+
+    <text x="155" y="180" font-size="15" font-weight="800" fill="#0F172A" text-anchor="middle">eBay Cassini Quality Score</text>
+
+    <!-- Checklist -->
+    <g transform="translate(24, 210)">
+      <text x="0" y="18" font-size="12" font-weight="700" fill="#10B981">✓ Title Keyword Density Maxed</text>
+      <text x="0" y="46" font-size="12" font-weight="700" fill="#10B981">✓ 12/12 High-Res Studio Photos</text>
+      <text x="0" y="74" font-size="12" font-weight="700" fill="#10B981">✓ All Required Specifics Populated</text>
+      <text x="0" y="102" font-size="12" font-weight="700" fill="#10B981">✓ Free International Shipping Included</text>
+      <text x="0" y="130" font-size="12" font-weight="700" fill="#10B981">✓ 30-Day Free Return Policy Active</text>
+      <text x="0" y="158" font-size="12" font-weight="700" fill="#10B981">✓ Top Rated Plus Ribbon Awarded</text>
+    </g>
+
+    <!-- Top Rated Ribbon Display -->
+    <rect x="24" y="405" width="262" height="42" rx="8" fill="#FFFBEB" stroke="#FDE68A"/>
+    <text x="155" y="431" font-size="12" font-weight="800" fill="#B45309" text-anchor="middle">★ Eligible for Top Rated Plus Seal</text>
+  </g>
+</svg>

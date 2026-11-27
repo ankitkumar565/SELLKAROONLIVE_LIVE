@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
+    </linearGradient>
+    <linearGradient id="headerGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0064D2"/>
+      <stop offset="100%" stop-color="#004B9B"/>
+    </linearGradient>
+    <linearGradient id="salesCurve" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0064D2" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#0064D2" stop-opacity="0.0"/>
+    </linearGradient>
+    <filter id="cardShadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="6" stdDeviation="12" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="675" fill="url(#bgGrad)"/>
+
+  <!-- Browser Header Window -->
+  <rect x="30" y="24" width="1140" height="627" rx="16" fill="#FFFFFF" filter="url(#cardShadow)"/>
+  <rect x="30" y="24" width="1140" height="46" rx="16" fill="#F1F5F9"/>
+  <circle cx="56" cy="47" r="6" fill="#EF4444"/>
+  <circle cx="76" cy="47" r="6" fill="#F59E0B"/>
+  <circle cx="96" cy="47" r="6" fill="#10B981"/>
+
+  <!-- Browser URL bar -->
+  <rect x="340" y="32" width="520" height="30" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="600" y="52" font-size="12" font-weight="600" fill="#64748B" text-anchor="middle">https://sellerhub.ebay.com/sh/ovw</text>
+
+  <!-- eBay Navigation Bar -->
+  <rect x="30" y="70" width="1140" height="56" fill="url(#headerGrad)"/>
+  
+  <!-- eBay Logo in Nav -->
+  <text x="60" y="106" font-size="24" font-weight="800">
+    <tspan fill="#E53238">e</tspan><tspan fill="#0064D2">b</tspan><tspan fill="#F5AF02">a</tspan><tspan fill="#86B817">y</tspan>
+  </text>
+  <text x="122" y="106" font-size="16" font-weight="700" fill="#FFFFFF">Seller Hub</text>
+
+  <!-- Nav Links -->
+  <text x="240" y="104" font-size="13" font-weight="600" fill="#FFFFFF">Overview</text>
+  <rect x="238" y="118" width="58" height="3" fill="#FFE11B"/>
+  <text x="330" y="104" font-size="13" font-weight="500" fill="rgba(255,255,255,0.85)">Orders (42)</text>
+  <text x="430" y="104" font-size="13" font-weight="500" fill="rgba(255,255,255,0.85)">Listings (2,180)</text>
+  <text x="550" y="104" font-size="13" font-weight="500" fill="rgba(255,255,255,0.85)">Marketing &amp; Ads</text>
+  <text x="680" y="104" font-size="13" font-weight="500" fill="rgba(255,255,255,0.85)">Performance</text>
+  <text x="800" y="104" font-size="13" font-weight="500" fill="rgba(255,255,255,0.85)">Payments (Payoneer)</text>
+
+  <!-- Top Rated Badge in Nav -->
+  <rect x="990" y="82" width="150" height="32" rx="16" fill="#F59E0B"/>
+  <text x="1065" y="103" font-size="11" font-weight="800" fill="#000000" text-anchor="middle">★ TOP RATED PLUS</text>
+
+  <!-- Main Content Area -->
+  <!-- KPI Row -->
+  <!-- Card 1: 30-Day Sales -->
+  <rect x="60" y="146" width="250" height="112" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="80" y="174" font-size="11" font-weight="700" fill="#64748B" text-transform="uppercase">30-Day Gross Sales</text>
+  <text x="80" y="214" font-size="28" font-weight="800" fill="#0F172A">$48,650.00</text>
+  <rect x="80" y="226" width="62" height="20" rx="4" fill="rgba(16,185,129,0.15)"/>
+  <text x="111" y="240" font-size="11" font-weight="800" fill="#10B981" text-anchor="middle">▲ +24.8%</text>
+  <text x="150" y="240" font-size="11" font-weight="600" fill="#94A3B8">vs last month</text>
+
+  <!-- Card 2: Items Sold -->
+  <rect x="330" y="146" width="250" height="112" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="350" y="174" font-size="11" font-weight="700" fill="#64748B" text-transform="uppercase">Items Sold</text>
+  <text x="350" y="214" font-size="28" font-weight="800" fill="#0064D2">1,428</text>
+  <text x="350" y="240" font-size="11" font-weight="600" fill="#64748B">Avg Sale Price: <tspan font-weight="700" fill="#0F172A">$34.06</tspan></text>
+
+  <!-- Card 3: Feedback Rating -->
+  <rect x="600" y="146" width="250" height="112" rx="12" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="620" y="174" font-size="11" font-weight="700" fill="#64748B" text-transform="uppercase">Feedback Score</text>
+  <text x="620" y="214" font-size="28" font-weight="800" fill="#F59E0B">100% (2,410)</text>
+  <text x="620" y="240" font-size="11" font-weight="600" fill="#10B981">★ 0 Negative Reviews (12 mo)</text>
+
+  <!-- Card 4: Global Shipping Status -->
+  <rect x="870" y="146" width="270" height="112" rx="12" fill="#EFF6FF" stroke="rgba(0,100,210,0.3)" stroke-width="1"/>
+  <text x="890" y="174" font-size="11" font-weight="700" fill="#0064D2" text-transform="uppercase">eBay Global Shipping (eIS)</text>
+  <text x="890" y="212" font-size="22" font-weight="800" fill="#0F172A">99.8% On-Time</text>
+  <text x="890" y="240" font-size="11" font-weight="600" fill="#10B981">✓ Tracking Uploaded &amp; Validated</text>
+
+  <!-- Body Section: Main Revenue Graph + Side Details -->
+  <!-- Revenue Graph Box -->
+  <rect x="60" y="278" width="670" height="340" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="84" y="312" font-size="16" font-weight="800" fill="#0F172A">Sales Velocity &amp; Promoted Listings Lift</text>
+  <text x="84" y="332" font-size="12" font-weight="500" fill="#64748B">Daily revenue across USA, UK, Germany, and Australia</text>
+
+  <!-- Legend -->
+  <circle cx="510" cy="316" r="5" fill="#0064D2"/>
+  <text x="522" y="320" font-size="11" font-weight="600" fill="#475569">Total Sales</text>
+  <circle cx="610" cy="316" r="5" fill="#10B981"/>
+  <text x="622" y="320" font-size="11" font-weight="600" fill="#475569">Promoted (5.8x)</text>
+
+  <!-- Graph Grid & Curves -->
+  <g transform="translate(84, 360)">
+    <!-- Horizontal Grid Lines -->
+    <line x1="0" y1="0" x2="620" y2="0" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="-10" y="4" font-size="10" font-weight="600" fill="#94A3B8" text-anchor="end">$2,500</text>
+    <line x1="0" y1="50" x2="620" y2="50" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="-10" y="54" font-size="10" font-weight="600" fill="#94A3B8" text-anchor="end">$2,000</text>
+    <line x1="0" y1="100" x2="620" y2="100" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="-10" y="104" font-size="10" font-weight="600" fill="#94A3B8" text-anchor="end">$1,500</text>
+    <line x1="0" y1="150" x2="620" y2="150" stroke="#F1F5F9" stroke-width="1"/>
+    <text x="-10" y="154" font-size="10" font-weight="600" fill="#94A3B8" text-anchor="end">$1,000</text>
+    <line x1="0" y1="200" x2="620" y2="200" stroke="#CBD5E1" stroke-width="1"/>
+    <text x="-10" y="204" font-size="10" font-weight="600" fill="#94A3B8" text-anchor="end">$0</text>
+
+    <!-- Curve Area -->
+    <path d="M0,170 Q70,140 140,110 T280,75 T420,40 T560,20 T620,10 L620,200 L0,200 Z" fill="url(#salesCurve)"/>
+    <!-- Blue Main Line -->
+    <path d="M0,170 Q70,140 140,110 T280,75 T420,40 T560,20 T620,10" fill="none" stroke="#0064D2" stroke-width="3" stroke-linecap="round"/>
+    <!-- Green Promoted Line -->
+    <path d="M0,190 Q70,170 140,150 T280,115 T420,80 T560,50 T620,38" fill="none" stroke="#10B981" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="4 4"/>
+
+    <!-- Data Callout Marker -->
+    <circle cx="560" cy="20" r="5" fill="#0064D2" stroke="#FFFFFF" stroke-width="2"/>
+    <rect x="495" y="-18" width="130" height="26" rx="6" fill="#0F172A"/>
+    <text x="560" y="-1" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">Today: $2,410.80</text>
+
+    <!-- X-Axis Labels -->
+    <text x="20" y="222" font-size="10" font-weight="600" fill="#94A3B8">Day 1</text>
+    <text x="140" y="222" font-size="10" font-weight="600" fill="#94A3B8">Day 7</text>
+    <text x="280" y="222" font-size="10" font-weight="600" fill="#94A3B8">Day 14</text>
+    <text x="420" y="222" font-size="10" font-weight="600" fill="#94A3B8">Day 21</text>
+    <text x="560" y="222" font-size="10" font-weight="600" fill="#94A3B8">Day 30</text>
+  </g>
+
+  <!-- Side Box: Top Export Countries & Seller Standards -->
+  <rect x="750" y="278" width="390" height="340" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="774" y="312" font-size="15" font-weight="800" fill="#0F172A">Top International Markets</text>
+  <text x="774" y="332" font-size="11" font-weight="500" fill="#64748B">Marketplace distribution &amp; revenue share</text>
+
+  <!-- Market 1: USA -->
+  <g transform="translate(774, 350)">
+    <text x="0" y="14" font-size="12" font-weight="700" fill="#0F172A">🇺🇸 United States (ebay.com)</text>
+    <text x="340" y="14" font-size="12" font-weight="800" fill="#0064D2" text-anchor="end">$28,450 (58%)</text>
+    <rect x="0" y="22" width="340" height="7" rx="3.5" fill="#E2E8F0"/>
+    <rect x="0" y="22" width="200" height="7" rx="3.5" fill="#0064D2"/>
+  </g>
+
+  <!-- Market 2: United Kingdom -->
+  <g transform="translate(774, 400)">
+    <text x="0" y="14" font-size="12" font-weight="700" fill="#0F172A">🇬🇧 United Kingdom (ebay.co.uk)</text>
+    <text x="340" y="14" font-size="12" font-weight="800" fill="#0064D2" text-anchor="end">£8,920 (22%)</text>
+    <rect x="0" y="22" width="340" height="7" rx="3.5" fill="#E2E8F0"/>
+    <rect x="0" y="22" width="130" height="7" rx="3.5" fill="#E53238"/>
+  </g>
+
+  <!-- Market 3: Germany -->
+  <g transform="translate(774, 450)">
+    <text x="0" y="14" font-size="12" font-weight="700" fill="#0F172A">🇩🇪 Germany (ebay.de)</text>
+    <text x="340" y="14" font-size="12" font-weight="800" fill="#0064D2" text-anchor="end">€4,890 (12%)</text>
+    <rect x="0" y="22" width="340" height="7" rx="3.5" fill="#E2E8F0"/>
+    <rect x="0" y="22" width="75" height="7" rx="3.5" fill="#F5AF02"/>
+  </g>
+
+  <!-- Market 4: Australia -->
+  <g transform="translate(774, 500)">
+    <text x="0" y="14" font-size="12" font-weight="700" fill="#0F172A">🇦🇺 Australia (ebay.com.au)</text>
+    <text x="340" y="14" font-size="12" font-weight="800" fill="#0064D2" text-anchor="end">A$3,840 (8%)</text>
+    <rect x="0" y="22" width="340" height="7" rx="3.5" fill="#E2E8F0"/>
+    <rect x="0" y="22" width="50" height="7" rx="3.5" fill="#86B817"/>
+  </g>
+
+  <!-- Seller Standards Ribbon Footer -->
+  <rect x="774" y="555" width="340" height="42" rx="8" fill="#F0FDF4" stroke="#BBF7D0" stroke-width="1"/>
+  <text x="944" y="581" font-size="12" font-weight="700" fill="#166534" text-anchor="middle">✓ Seller Level: Top Rated (Global)</text>
+</svg>

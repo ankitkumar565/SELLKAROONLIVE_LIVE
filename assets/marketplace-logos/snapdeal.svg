@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="sdGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E40046"/>
+      <stop offset="100%" stop-color="#B80037"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="26" fill="url(#sdGrad)"/>
+  <g transform="translate(30, 24)">
+    <!-- Box Logo in White -->
+    <path fill="#FFFFFF" d="M30 8L8 20v36l22 12 22-12V20L30 8zm0 7.2l14.8 8.1L30 31.4l-14.8-8.1L30 15.2zm-18 13.8l16 8.8v22.6l-16-8.7V29zm36 22.7L32 60.5V37.8l16-8.8v22.7z"/>
+  </g>
+</svg>

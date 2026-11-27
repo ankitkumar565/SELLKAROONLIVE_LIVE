@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" width="1000" height="750" font-family="'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif">
+  <!-- Background -->
+  <rect width="1000" height="750" fill="#F8FAFC"/>
+
+  <!-- Browser Window Wrapper -->
+  <rect x="20" y="20" width="960" height="710" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <rect x="20" y="20" width="960" height="42" rx="14" fill="#F1F5F9"/>
+  <circle cx="44" cy="41" r="5" fill="#EF4444"/>
+  <circle cx="60" cy="41" r="5" fill="#F59E0B"/>
+  <circle cx="76" cy="41" r="5" fill="#10B981"/>
+  <rect x="260" y="28" width="480" height="26" rx="6" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="500" y="45" font-size="11" font-weight="600" fill="#64748B" text-anchor="middle">https://sellerhub.ebay.com/sh/ord/?filter=status:AWAITING_SHIPMENT</text>
+
+  <!-- Header Bar -->
+  <rect x="20" y="62" width="960" height="52" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="48" y="96" font-size="22" font-weight="800">
+    <tspan fill="#E53238">e</tspan><tspan fill="#0064D2">b</tspan><tspan fill="#F5AF02">a</tspan><tspan fill="#86B817">y</tspan>
+  </text>
+  <text x="108" y="95" font-size="14" font-weight="700" fill="#475569">Orders &amp; Global Shipping Logistics Dashboard</text>
+
+  <!-- KPI Row -->
+  <g transform="translate(50, 130)">
+    <rect x="0" y="0" width="210" height="90" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="20" y="26" font-size="11" font-weight="700" fill="#64748B">AWAITING SHIPMENT</text>
+    <text x="20" y="60" font-size="24" font-weight="800" fill="#0064D2">48 Orders</text>
+    <text x="20" y="78" font-size="11" font-weight="700" fill="#10B981">Within 24h SLA</text>
+
+    <rect x="230" y="0" width="210" height="90" rx="10" fill="#F0FDF4" stroke="#86EFAC"/>
+    <text x="250" y="26" font-size="11" font-weight="700" fill="#166534">TRACKING UPLOAD RATE</text>
+    <text x="250" y="60" font-size="24" font-weight="800" fill="#10B981">99.8%</text>
+    <text x="250" y="78" font-size="11" font-weight="700" fill="#15803D">Target: &gt;95.0%</text>
+
+    <rect x="460" y="0" width="210" height="90" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+    <text x="480" y="26" font-size="11" font-weight="700" fill="#64748B">TRANSACTION DEFECT RATE</text>
+    <text x="480" y="60" font-size="24" font-weight="800" fill="#10B981">0.08%</text>
+    <text x="480" y="78" font-size="11" font-weight="600" fill="#64748B">Max Allowed: 0.50%</text>
+
+    <rect x="690" y="0" width="210" height="90" rx="10" fill="#EFF6FF" stroke="#BFDBFE"/>
+    <text x="710" y="26" font-size="11" font-weight="700" fill="#0064D2">SELLER LEVEL</text>
+    <text x="710" y="60" font-size="20" font-weight="800" fill="#0F172A">Top Rated</text>
+    <text x="710" y="78" font-size="11" font-weight="800" fill="#F5AF02">★ Top Rated Plus Ribbon</text>
+  </g>
+
+  <!-- Orders Shipping Dispatch Table -->
+  <g transform="translate(50, 245)">
+    <rect x="0" y="0" width="900" height="450" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+    
+    <!-- Table Header -->
+    <rect x="0" y="0" width="900" height="42" rx="12" fill="#F8FAFC"/>
+    <text x="24" y="26" font-size="12" font-weight="700" fill="#64748B">ORDER NUMBER</text>
+    <text x="180" y="26" font-size="12" font-weight="700" fill="#64748B">DESTINATION</text>
+    <text x="340" y="26" font-size="12" font-weight="700" fill="#64748B">ITEM TITLE</text>
+    <text x="600" y="26" font-size="12" font-weight="700" fill="#64748B">COURIER / TRACKING</text>
+    <text x="800" y="26" font-size="12" font-weight="700" fill="#64748B">DISPATCH</text>
+
+    <!-- Order 1 -->
+    <g transform="translate(0, 50)">
+      <line x1="0" y1="52" x2="900" y2="52" stroke="#F1F5F9" stroke-width="1"/>
+      <text x="24" y="32" font-size="13" font-weight="700" fill="#0F172A">#19-09241-102</text>
+      <text x="180" y="32" font-size="12" font-weight="600" fill="#0F172A">🇺🇸 California, USA</text>
+      <text x="340" y="32" font-size="12" font-weight="600" fill="#475569">Leather Messenger Bag Vintage</text>
+      <text x="600" y="32" font-size="12" font-weight="700" fill="#0064D2">DHL Express #928172641</text>
+      <rect x="800" y="16" width="80" height="22" rx="4" fill="#DCFCE7"/>
+      <text x="840" y="31" font-size="11" font-weight="800" fill="#166534" text-anchor="middle">DISPATCHED</text>
+    </g>
+
+    <!-- Order 2 -->
+    <g transform="translate(0, 110)">
+      <line x1="0" y1="52" x2="900" y2="52" stroke="#F1F5F9" stroke-width="1"/>
+      <text x="24" y="32" font-size="13" font-weight="700" fill="#0F172A">#19-09241-103</text>
+      <text x="180" y="32" font-size="12" font-weight="600" fill="#0F172A">🇬🇧 London, UK</text>
+      <text x="340" y="32" font-size="12" font-weight="600" fill="#475569">Vintage Silver Gemstone Ring</text>
+      <text x="600" y="32" font-size="12" font-weight="700" fill="#0064D2">FedEx Int. #781920194</text>
+      <rect x="800" y="16" width="80" height="22" rx="4" fill="#DCFCE7"/>
+      <text x="840" y="31" font-size="11" font-weight="800" fill="#166534" text-anchor="middle">DISPATCHED</text>
+    </g>
+
+    <!-- Order 3 -->
+    <g transform="translate(0, 170)">
+      <line x1="0" y1="52" x2="900" y2="52" stroke="#F1F5F9" stroke-width="1"/>
+      <text x="24" y="32" font-size="13" font-weight="700" fill="#0F172A">#19-09241-104</text>
+      <text x="180" y="32" font-size="12" font-weight="600" fill="#0F172A">🇩🇪 Munich, Germany</text>
+      <text x="340" y="32" font-size="12" font-weight="600" fill="#475569">Brass Antique Maritime Compass</text>
+      <text x="600" y="32" font-size="12" font-weight="700" fill="#0064D2">India Post EMS #IN849201</text>
+      <rect x="800" y="16" width="80" height="22" rx="4" fill="#FEF3C7"/>
+      <text x="840" y="31" font-size="11" font-weight="800" fill="#92400E" text-anchor="middle">READY TO SHIP</text>
+    </g>
+
+    <!-- Order 4 -->
+    <g transform="translate(0, 230)">
+      <line x1="0" y1="52" x2="900" y2="52" stroke="#F1F5F9" stroke-width="1"/>
+      <text x="24" y="32" font-size="13" font-weight="700" fill="#0F172A">#19-09241-105</text>
+      <text x="180" y="32" font-size="12" font-weight="600" fill="#0F172A">🇦🇺 Sydney, Australia</text>
+      <text x="340" y="32" font-size="12" font-weight="600" fill="#475569">Handmade Cotton Tunic Dress</text>
+      <text x="600" y="32" font-size="12" font-weight="700" fill="#0064D2">eBay Int. Shipping (eIS)</text>
+      <rect x="800" y="16" width="80" height="22" rx="4" fill="#DCFCE7"/>
+      <text x="840" y="31" font-size="11" font-weight="800" fill="#166534" text-anchor="middle">DISPATCHED</text>
+    </g>
+
+    <!-- Resolution Center Guarantee Footer -->
+    <rect x="24" y="330" width="852" height="52" rx="8" fill="#F0FDF4" stroke="#86EFAC"/>
+    <text x="450" y="362" font-size="12" font-weight="700" fill="#166534" text-anchor="middle">✓ 0 Open Buyer Cases • 100% Protection with eBay Money Back Guarantee (MBG) &amp; Seller Protections.</text>
+  </g>
+</svg>

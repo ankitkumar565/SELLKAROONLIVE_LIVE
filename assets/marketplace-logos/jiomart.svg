@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="jmGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0078AD"/>
+      <stop offset="100%" stop-color="#005A84"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="26" fill="url(#jmGrad)"/>
+  <g transform="translate(18, 22)">
+    <!-- Jio Sphere in Red -->
+    <circle cx="42" cy="22" r="14" fill="#E11925"/>
+    <text x="42" y="27" font-family="'Poppins', sans-serif" font-weight="900" font-size="16" fill="#FFFFFF" text-anchor="middle">Jio</text>
+    <!-- Mart text in white -->
+    <text x="42" y="58" font-family="'Poppins', sans-serif" font-weight="800" font-size="20" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">mart</text>
+    <!-- Green Accent Line -->
+    <rect x="22" y="66" width="40" height="4" rx="2" fill="#88C425"/>
+  </g>
+</svg>

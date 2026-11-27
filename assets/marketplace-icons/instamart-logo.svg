@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="imGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FC8019"/>
+      <stop offset="100%" stop-color="#E26500"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="26" fill="url(#imGrad)"/>
+  <g transform="translate(25, 24)">
+    <!-- Swiggy delivery pin mark -->
+    <path fill="#FFFFFF" d="M35 12C20.6 12 9 23.6 9 38c0 18.5 21.6 37.8 24.8 40.6 1.2 1 2.8 1 4 0 3.2-2.8 24.8-22.1 24.8-40.6C62.6 23.6 51 12 35 12zm0 21.2c-5.2 0-9.4-4.2-9.4-9.4s4.2-9.4 9.4-9.4 9.4 4.2 9.4 9.4-4.2 9.4-9.4 9.4z" opacity="0.95"/>
+    <path fill="#FC8019" d="M35 18.5c-3.6 0-6.5 2.9-6.5 6.5s2.9 6.5 6.5 6.5 6.5-2.9 6.5-6.5-2.9-6.5-6.5-6.5z"/>
+  </g>
+</svg>

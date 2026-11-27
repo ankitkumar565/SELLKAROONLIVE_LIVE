@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="fkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2874F0"/>
+      <stop offset="100%" stop-color="#1856BD"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="26" fill="url(#fkGrad)"/>
+  <g transform="translate(24, 20)">
+    <!-- Shopping Bag in Yellow -->
+    <path fill="#FFE11B" d="M12 28.5c0-1.8 1.2-3.3 2.9-3.7l38.2-8.5c2.3-.5 4.5 1.2 4.5 3.6v45.2c0 2.2-1.8 4-4 4H16c-2.2 0-4-1.8-4-4V28.5z"/>
+    <!-- Bag Handle -->
+    <path fill="none" stroke="#FFE11B" stroke-width="4.5" stroke-linecap="round" d="M26 24.5V17c0-5 4-9 9-9s9 4 9 9v7.5"/>
+    <!-- Flipkart 'f' in blue italic -->
+    <path fill="#2874F0" d="M38.8 33.2c4.2 0 7.8 2.2 7.8 7.2h-4.4c0-2.4-1.4-3.4-3.4-3.4-2.8 0-4.6 2.2-4.6 6.8h7.2v3.6h-7.2v17.2h-4.8V47.4h-3.8v-3.6h3.8v-3.4c0-4.8 2.8-7.2 7.4-7.2z"/>
+    <!-- Spark / Speed Lines in White -->
+    <path fill="#FFFFFF" d="M19 36l3-1.5-1.5 5 4-2-2 6 5-3-3 8"/>
+  </g>
+</svg>

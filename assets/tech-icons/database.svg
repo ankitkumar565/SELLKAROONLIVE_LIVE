@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="100%" height="100%" fill="none">
+  <defs>
+    <linearGradient id="dbTopGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+    <linearGradient id="dbBodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4338CA"/>
+      <stop offset="100%" stop-color="#3730A3"/>
+    </linearGradient>
+  </defs>
+  <!-- Top Disk -->
+  <path d="M10 16 C10 10.5 19.85 6 32 6 C44.15 6 54 10.5 54 16 C54 21.5 44.15 26 32 26 C19.85 26 10 21.5 10 16 Z" fill="url(#dbTopGrad)"/>
+  <ellipse cx="32" cy="15" rx="20" ry="8.5" fill="#818CF8"/>
+  <ellipse cx="32" cy="14" rx="16" ry="6.5" fill="#C7D2FE"/>
+  <!-- Middle Tier -->
+  <path d="M10 17 V31 C10 36.5 19.85 41 32 41 C44.15 41 54 36.5 54 31 V17 C49 22 39 25 32 25 C25 25 15 22 10 17 Z" fill="url(#dbBodyGrad)"/>
+  <ellipse cx="32" cy="30" rx="20" ry="7.5" fill="none" stroke="#818CF8" stroke-width="1.5" opacity="0.6"/>
+  <circle cx="18" cy="27" r="2.5" fill="#10B981"/>
+  <!-- Bottom Tier -->
+  <path d="M10 32 V46 C10 51.5 19.85 56 32 56 C44.15 56 54 51.5 54 46 V32 C49 37 39 40 32 40 C25 40 15 37 10 32 Z" fill="#312E81"/>
+  <circle cx="18" cy="42" r="2.5" fill="#10B981"/>
+  <circle cx="26" cy="42" r="2.5" fill="#38BDF8"/>
+</svg>
